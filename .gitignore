@@ -96,7 +96,8 @@ reference apk/
 320kbps-addon/
 plan.md
 
-.agents/
+.agents/*
+!.agents/environment.json
 builds/
 
 .impeccable/
